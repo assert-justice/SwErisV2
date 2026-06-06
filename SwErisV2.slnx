@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Eris/Eris.csproj" />
+  <Project Path="ErisPhysics2D/ErisPhysics2D.csproj" />
+  <Project Path="Roja/Roja.csproj" />
+  <Project Path="SpoonWitch/SpoonWitch.csproj" />
+</Solution>
